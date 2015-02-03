@@ -51,10 +51,16 @@ a URL session each time the world list is opened.
 |----|----|
 |0|F2p|
 |1|P2p|
-|5|PvP|
-|33|Bounty|
-|1025|High Risk|
-|1029|PvP - High Risk|
+|4|PvP|
+|32|Bounty|
+|1024|High Risk|
+
+Multiple world types are represented by the following:
+Type | 4 = Pvp
+Type | 1 = Members
+
+For example,
+(1024 | 4 | 1) = 1029 which is a member's high risk Pvp world.
 
 ## Port Type - 8
 |Value|World|JS5|
