@@ -1,6 +1,6 @@
 |Parameter | Definition | Actual Value|
 |----------|-------|-------|
-|    1     |   -   | true  |
+|    1     |   Member World   | true  |
 |    2     |   -   | true  |
 |    3     |[Game Type](https://github.com/kinztechcom/OSRS-Refactored/blob/master/src/GameDefinition.java)|5|
 |    4     |Default|true|
@@ -14,7 +14,10 @@
 
 # Explanation
 
-## Game Type
+## Member World
+True/False
+
+## Game Type - 3
 In the OSRS client there are currently 6 defined game definitions
 * RuneScape (0)
 * Stellar Dawn (1)
@@ -23,14 +26,14 @@ In the OSRS client there are currently 6 defined game definitions
 * Game 5 (4)
 * RuneScape 2007 (5)
 
-## Build Type
+## Build Type - 5
 In the OSRS client there are currently 4 defined build types
 * LIVE (0)
 * RC (1)
 * WIP (2)
 * BUILDLIVE (3)
 
-## World List URL
+## World List URL - 6
 The world list is created on demand and returned as data written to a .ws file which is [loaded and read](https://github.com/kinztechcom/OSRS-Refactored/blob/master/src/World.java#L23) through
 a URL session each time the world list is opened.
 ### Structure
@@ -43,7 +46,7 @@ a URL session each time the world list is opened.
    * Flag ID - Unsigned Byte
    * Player Count - Unsigned LE Short (I believe)
 
-## World Type
+## World Type - 7
 |ID|Type|
 |----|----|
 |0|F2p|
@@ -53,13 +56,13 @@ a URL session each time the world list is opened.
 |1025|High Risk|
 |1029|PvP - High Risk|
 
-## Port Type
+## Port Type - 8
 |Value|World|JS5|
 |----|----|----|
 |0|43594|443|
 |1|40000 + worldID|50000 + worldID|
 
-## World ID
+## World ID - 9
 The pre-selected World ID.
 
 ## Hide World List
